@@ -1,22 +1,13 @@
 /**
- * KantinKu - Vanilla JavaScript (Fetch API & DOM Manipulation)
- * Standar Silabus RPS Pemrograman Web (Pertemuan 5: JavaScript Modern & Asinkron)
- * 
- * Fitur:
- * 1. Manipulasi DOM (Document Object Model)
- * 2. Event Handling (addEventListener, preventDefault)
- * 3. Asynchronous Programming (Fetch API, async/await, Promise, JSON)
- * 4. Interaktivitas Dinamis Keranjang Belanja & Toast Notification tanpa reload halaman
+ * KantinKu client-side cart & toast notification helper.
  */
 
 document.addEventListener('DOMContentLoaded', function () {
-    console.log('[KantinKu] Vanilla JS Engine aktif.');
-
-    // 1. Ambil CSRF Token dari meta tag HTML
+    // Ambil CSRF token dari meta tag HTML
     const csrfMeta = document.querySelector('meta[name="csrf-token"]');
     const csrfToken = csrfMeta ? csrfMeta.getAttribute('content') : '';
 
-    // 2. Fungsi Toast Notification Dinamis (Manipulasi DOM Murni)
+    // Toast notification dinamis
     function showToast(message, type = 'success') {
         let container = document.getElementById('toast-container');
         if (!container) {
@@ -154,7 +145,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    // Ekspos helper ke window untuk kebutuhan pengujian di browser console
+    // Ekspos helper ke window
     window.kantinKu = {
         showToast: showToast,
         updateCartBadges: updateCartBadges
