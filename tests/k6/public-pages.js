@@ -5,10 +5,9 @@ import exec from 'k6/execution';
 export const BASE_URL = (__ENV.BASE_URL || 'http://127.0.0.1:8000').replace(/\/+$/, '');
 
 /**
- * Daftar seluruh tampilan KantinKu (sesuai folder ss tampilan kantinku)
- * dan endpoint REST API v1 (sesuai branch feature/audit-rest-api-mysql).
- * Semua pengujian hanya menggunakan request GET (read-only / aman,
- * tidak membuat pesanan, akun, pembayaran, sengketa, atau log baru).
+ * Daftar endpoint halaman web (HTML) dan REST API v1 (JSON) KantinKu.
+ * Seluruh pengujian hanya menggunakan request GET (read-only) sehingga tidak
+ * mengubah data transaksi, akun, pembayaran, sengketa, atau log.
  */
 export const ENDPOINTS = [
   // Publik & Autentikasi (HTML)
@@ -48,7 +47,7 @@ export const ENDPOINTS = [
   { name: 'Admin - Log Aktivitas & Audit', path: '/admin/logs', type: 'html', group: 'admin' },
   { name: 'Admin - Profil Administrator', path: '/admin/profile', type: 'html', group: 'admin' },
 
-  // REST API v1 Read-Only (JSON - branch feature/audit-rest-api-mysql)
+  // REST API v1 Read-Only (JSON)
   { name: 'API v1 - Daftar Kantin', path: '/api/v1/canteens', type: 'json', group: 'api' },
   { name: 'API v1 - Detail Warung s1', path: '/api/v1/canteens/s1', type: 'json', group: 'api' },
   { name: 'API v1 - Katalog Menu', path: '/api/v1/menus', type: 'json', group: 'api' },
