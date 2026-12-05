@@ -89,9 +89,7 @@
             </div>
         </div>
 
-        <div class="hidden md:block md:col-span-4 lg:col-span-5 xl:col-span-6">
-            <!-- Space for food photography on background image to shine through cleanly -->
-        </div>
+        <div class="hidden md:block md:col-span-4 lg:col-span-5 xl:col-span-6"></div>
     </section>
 
     <!-- Footer -->
