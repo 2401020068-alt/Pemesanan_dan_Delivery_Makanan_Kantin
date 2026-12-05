@@ -75,7 +75,7 @@ class AdminController extends Controller
         $approval = $action === 'approve' ? 'approved' : 'rejected';
         $seller->update(['approval' => $approval]);
 
-        // Opsi B: Auto-approve / reject warung milik penjual ini
+        // Sinkronkan status persetujuan warung milik penjual
         if ($seller->shop) {
             $seller->shop->update(['approval' => $approval]);
         }
