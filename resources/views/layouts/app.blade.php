@@ -229,7 +229,7 @@
             outline: none !important;
         }
 
-        /* Rich Emerald Theme for profile & disputes requested by user */
+        /* Emerald background theme for profile and disputes pages */
         .pattern-emerald {
             background-color: #082318 !important;
             background-image: 
