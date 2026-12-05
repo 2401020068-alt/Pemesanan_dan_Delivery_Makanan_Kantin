@@ -94,7 +94,7 @@ Route::prefix('admin')->name('admin.')->group(function () {
     Route::post('/profile', [AdminController::class, 'updateProfile'])->name('profile.update');
 });
 
-// REST API v1 Routes (JSON Responses) - Sesuai Silabus RPS Pertemuan 6 & 12
+// REST API v1 Routes
 Route::prefix('api/v1')->name('api.v1.')->group(function () {
     Route::get('/canteens', [ApiController::class, 'getCanteens'])->name('canteens');
     Route::get('/canteens/{id}', [ApiController::class, 'getCanteenDetail'])->name('canteens.detail');
