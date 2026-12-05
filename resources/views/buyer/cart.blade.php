@@ -14,7 +14,6 @@
             <!-- Left: Cart Items -->
             <div class="lg:col-span-2 space-y-4">
                 <!-- Shop Info Banner -->
-                <!-- Shop Info Banner -->
                 @if(isset($shops) && count($shops) > 1)
                     <div class="bg-gradient-to-r from-[#EAF2ED] via-[#F2F7F4] to-[#E3ECE6] border border-[#BFD4C7] rounded-2xl p-4 sm:p-4.5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3.5 shadow-xs">
                         <div class="flex items-center gap-3.5">
@@ -78,7 +77,7 @@
                                 </div>
 
                                 <div class="mt-3 flex items-center gap-3">
-                                    <!-- Qty Stepper with clean SVGs -->
+                                    <!-- Qty Stepper -->
                                     <div class="inline-flex items-center rounded-xl border border-[#E5ECE7] bg-[#F4F6F4] p-1">
                                         <form action="{{ route('buyer.cart.update') }}" method="POST">
                                             @csrf
