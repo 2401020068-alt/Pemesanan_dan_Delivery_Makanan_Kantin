@@ -4,9 +4,9 @@
 
 @section('content')
 <div class="space-y-8">
-    <!-- Hero / Promo Showcase Banner with Deep Moss Multi-Layer Gradient -->
+    <!-- Hero Banner -->
     <div class="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#163322] via-[#1D402C] to-[#264F38] p-6 sm:p-8 lg:p-10 text-white shadow-xl border border-white/10 ring-1 ring-white/10">
-        <!-- Ambient decorative background glows (pure CSS) -->
+        <!-- Decorative Background Glows -->
         <div class="pointer-events-none absolute -top-20 -right-20 h-80 w-80 rounded-full bg-gradient-to-br from-[#709981]/25 to-transparent blur-3xl"></div>
         <div class="pointer-events-none absolute -bottom-16 -left-16 h-72 w-72 rounded-full bg-gradient-to-tr from-[#A68A68]/15 via-[#3F6E52]/20 to-transparent blur-2xl"></div>
         <div class="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,_var(--tw-gradient-stops))] from-white/5 via-transparent to-transparent"></div>
@@ -26,7 +26,7 @@
                 Pesan makanan hangat dari warung kantin favorit di kampus, bayar praktis via QRIS, dan nikmati hidangan lezat langsung di kelas atau ruanganmu.
             </p>
 
-            <!-- Search Input Form with elevated floating container -->
+            <!-- Search Form -->
             <form action="{{ route('buyer.index') }}" method="GET" class="mt-6 max-w-xl">
                 <div class="relative flex items-center bg-white rounded-2xl p-1.5 shadow-lg shadow-black/15 border border-white/40 transition-all focus-within:ring-2 focus-within:ring-[#BFD4C7] focus-within:shadow-xl">
                     <div class="flex items-center pl-3.5 pr-2 pointer-events-none text-[#76847B]">
