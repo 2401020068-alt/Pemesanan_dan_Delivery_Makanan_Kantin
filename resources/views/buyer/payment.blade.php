@@ -77,7 +77,7 @@
             </div>
 
             @if($order->payment_method === 'QRIS')
-                <!-- Authentic Digital QRIS Stand Card -->
+                <!-- QRIS Payment Card -->
                 <div class="bg-white rounded-3xl border border-[#E5ECE7] p-6 sm:p-7 shadow-subtle space-y-6">
                     <!-- QRIS Stand Frame -->
                     <div id="qrisContainer" class="max-w-sm mx-auto bg-white rounded-3xl border-2 border-[#1A241E]/15 p-5 shadow-float relative transition-transform hover:scale-[1.01]">
@@ -109,7 +109,7 @@
                             </div>
                         </div>
 
-                        <!-- QR Code Visual (High Density & Clean Design) -->
+                        <!-- QR Code Visual -->
                         <div class="relative bg-white p-3 rounded-2xl border border-[#E5ECE7] shadow-inner my-2 flex items-center justify-center">
                             <svg class="w-56 h-56 max-w-full" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
                                 <rect width="200" height="200" fill="white"/>
@@ -148,7 +148,7 @@
                                 <rect x="28" y="108" width="8" height="8" fill="#173022"/>
                                 <rect x="28" y="122" width="8" height="8" fill="#173022"/>
 
-                                <!-- Dense Realistic Matrix Modules -->
+                                <!-- QR Matrix Modules -->
                                 <rect x="66" y="44" width="8" height="8" fill="#173022"/>
                                 <rect x="74" y="52" width="8" height="8" fill="#2D553D"/>
                                 <rect x="88" y="44" width="8" height="8" fill="#173022"/>
